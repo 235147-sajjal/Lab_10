@@ -1,0 +1,24 @@
+Train/validation/test rows: 2712 904 905
+
+Validation F1-scores:
+KNN (n_neighbors=3): 0.126
+KNN (n_neighbors=5): 0.132
+KNN (n_neighbors=9): 0.118
+Decision Tree (max_depth=3): 0.053
+Decision Tree (max_depth=5): 0.068
+Decision Tree (max_depth=8): 0.230
+
+Chosen model: Decision Tree (max_depth=8)
+
+Final test confusion matrix:
+[[777  24]
+ [ 91  13]]
+Precision: 0.351
+Recall: 0.125
+F1-score: 0.184
+ROC-AUC: 0.550
+
+Conclusion:
+The model had 91 false negatives, meaning it missed 91 of the 104 actual subscribers.
+Its recall was 0.125, which is the share of actual subscribers it found.
+Reducing false negatives would increase recall and help the bank miss fewer potential customers.
